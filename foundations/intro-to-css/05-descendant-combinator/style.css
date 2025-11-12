@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+.container p {
+  background-color: #ffff00;
+  color: #ff0000;
+  font-size: 20px;
+  text-align: center;
+}
+
+/*
+instead of ".container p", in this case,
+we could have also used the following:
+".container .text"
+"div p"
+"div .text"
+*/
+
